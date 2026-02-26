@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+
+    <script>
+        function validateForm() {
+            var age = document.forms["regForm"]["age"].value;
+
+            if (age > 100) {
+                alert("Age cannot be greater than 100");
+                return false;
+            }
+
+            return true;
+        }
+    </script>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form name="regForm" onsubmit="return validateForm()">
+
+    Name:
+    <input type="text" name="name" required>
+    <br><br>
+
+    Password:
+    <input type="password" name="password"
+           required
+           pattern="^(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[@$!%*?&]).{8,}$"
+           title="Password must contain at least 8 characters, including uppercase, lowercase, number and special character">
+    <br><br>
+
+    Email:
+    <input type="email" name="email" required>
+    <br><br>
+
+    Age:
+    <input type="number" name="age" min="0" max="100" required>
+    <br><br>
+
+    Gender:
+    <input type="radio" name="gender" value="Male" required> Male
+    <input type="radio" name="gender" value="Female" required> Female
+    <br><br>
+
+    Hobbies:
+    <input type="checkbox" name="hobby"> Reading
+    <input type="checkbox" name="hobby"> Sports
+    <br><br>
+
+    Date of Birth:
+    <input type="date" name="dob" required>
+    <br><br>
+
+    Upload Resume:
+    <input type="file" name="file" accept=".pdf,.doc,.docx" required>
+    <br><br>
+
+    <!-- <input type="submit" value="Submit">
+    <input type="reset" value="Reset"> -->
+  <button type="submit" >Submit</button>
+
+   
+    <button type="reset" >Reset</button>
+
+</form>
+
+</body>
+</html>

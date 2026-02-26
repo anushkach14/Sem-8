@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Main Input Types Form</title>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form>
+
+    <!-- Text -->
+    Name:
+    <input type="text" name="name"><br><br>
+
+    <!-- Password -->
+    Password:
+    <input type="password" name="password"><br><br>
+
+    <!-- Email -->
+    Email:
+    <input type="email" name="email"><br><br>
+
+    <!-- Number -->
+    Age:
+    <input type="number" name="age"><br><br>
+
+    <!-- Radio -->
+    Gender:
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <br><br>
+
+    <!-- Checkbox -->
+    Hobbies:
+    <input type="checkbox" name="hobby"> Reading
+    <input type="checkbox" name="hobby"> Sports
+    <br><br>
+
+    <!-- Date -->
+    Date of Birth:
+    <input type="date" name="dob"><br><br>
+
+    <!-- File -->
+    Upload Resume:
+    <input type="file" name="file"><br><br>
+
+    <!-- Submit -->
+    <input type="submit" value="Submit">
+
+    <!-- Reset -->
+    <input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>

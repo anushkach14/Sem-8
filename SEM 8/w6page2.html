@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ABC.COM - Page 2</title>
+</head>
+<body>
+
+<h2>Welcome to ABC.COM</h2>
+
+<p>
+ABC.COM is a leading platform providing high quality services and solutions.
+We are committed to excellence and customer satisfaction.
+</p>
+
+<form action="w6page3.html" method="get">
+    <!-- Hidden field to carry name forward -->
+    <input type="hidden" name="username" value="">
+    <input type="submit" value="Next">
+</form>
+
+<script>
+    // Get name from URL and assign to hidden field
+    const params = new URLSearchParams(window.location.search);
+    const name = params.get("username");
+    document.querySelector("input[name='username']").value = name;
+</script>
+
+</body>
+</html>
